@@ -20,6 +20,7 @@ export type Database = {
           id: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content?: Json | null
           id?: number
